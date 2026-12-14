@@ -1,0 +1,12 @@
+{
+  "name": "wt2-6-makhanbetali",
+  "version": "1.0.0",
+  "description": "Assignment 1 - Travel Planner (Road-Trip Cost Calculator)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
