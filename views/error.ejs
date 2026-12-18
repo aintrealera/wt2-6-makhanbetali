@@ -1,0 +1,17 @@
+<%- include('partials/header') %>
+<section class="card error-card">
+  <h1>Error <%= status %></h1>
+  <p><%= message %></p>
+  <% if (details && Object.keys(details).length > 0) { %>
+    <ul class="error-list">
+      <% for (const [field, msg] of Object.entries(details)) { %>
+        <li><strong><%= field %>:</strong> <%= msg %></li>
+      <% } %>
+    </ul>
+  <% } %>
+  <div class="actions">
+    <a href="javascript:history.back()" class="btn btn-secondary">Go Back</a>
+    <a href="/trips" class="btn btn-primary">All Trips</a>
+  </div>
+</section>
+<%- include('partials/footer') %>

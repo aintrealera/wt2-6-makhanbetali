@@ -1,0 +1,32 @@
+<%- include('../partials/header') %>
+
+<% if (message) { %>
+  <div class="alert alert-success"><%= message %></div>
+<% } %>
+
+<article class="card">
+  <div class="page-head">
+    <h1><%= trip.title %></h1>
+    <span class="badge badge-<%= trip.status %>"><%= trip.status %></span>
+  </div>
+
+  <ul class="details-list">
+    <li><strong>Destination:</strong> <%= trip.destination %></li>
+    <li><strong>Start Date:</strong> <%= trip.startDate %></li>
+    <li><strong>End Date:</strong> <%= trip.endDate %></li>
+    <li><strong>Budget:</strong> <%= trip.budget %> KZT</li>
+    <li><strong>Notes:</strong> <%= trip.notes || '—' %></li>
+    <li><strong>Created:</strong> <%= trip.createdAt %></li>
+    <li><strong>Updated:</strong> <%= trip.updatedAt %></li>
+  </ul>
+
+  <div class="actions">
+    <a href="/trips/<%= trip.id %>/edit" class="btn btn-primary">Edit</a>
+    <form method="POST" action="/trips/<%= trip.id %>/delete" onsubmit="return confirm('Delete this trip?');" style="display:inline;">
+      <button type="submit" class="btn btn-danger">Delete</button>
+    </form>
+    <a href="/trips" class="btn btn-secondary">Back to List</a>
+  </div>
+</article>
+
+<%- include('../partials/footer') %>

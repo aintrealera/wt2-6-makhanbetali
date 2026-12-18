@@ -2,7 +2,7 @@
 
 - **AI Tool Used:** Google Gemini
 - **How It Was Used:**
-  - Assisted in structuring the project files and modular architecture (`server.js`, `lib/calculator.js`, `lib/validate.js`, `lib/storage.js`, `lib/http-utils.js`) according to Assignment 1 requirements.
+  - Assisted in structuring the project files architecture (`server.js`, `lib/calculator.js`, `lib/validate.js`, `lib/storage.js`, `lib/http-utils.js`) according to Assignment 1 requirements.
   - Helped verify edge cases for HTTP status codes (`400`, `404`, `405`, `413`, `500`) and asynchronous file writing with a promise queue.
   - Provided templates for responsive HTML/CSS layout and `README.md` documentation.
 - **Manual Work & Modifications:**

@@ -1,0 +1,63 @@
+<%- include('partials/header') %>
+
+<section class="card form-card">
+  <h1>Road-Trip Cost Calculator</h1>
+
+  <% if (errors) { %>
+    <div class="alert alert-error">
+      <strong>Please fix the following errors:</strong>
+      <ul class="error-list">
+        <% for (const [field, msg] of Object.entries(errors)) { %>
+          <li><strong><%= field %>:</strong> <%= msg %></li>
+        <% } %>
+      </ul>
+    </div>
+  <% } %>
+
+  <form method="GET" action="/calculator">
+    <div class="form-row">
+      <div class="form-group">
+        <label for="distance">Distance (km) *</label>
+        <input type="number" id="distance" name="distance" step="any" min="1" max="50000" required value="<%= values.distance || '' %>">
+      </div>
+      <div class="form-group">
+        <label for="consumption">Consumption (L/100 km) *</label>
+        <input type="number" id="consumption" name="consumption" step="any" min="0.1" max="100" required value="<%= values.consumption || '' %>">
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="fuelPrice">Fuel Price (KZT/L) *</label>
+        <input type="number" id="fuelPrice" name="fuelPrice" step="any" min="1" max="10000" required value="<%= values.fuelPrice || '' %>">
+      </div>
+      <div class="form-group">
+        <label for="passengers">Passengers *</label>
+        <input type="number" id="passengers" name="passengers" step="1" min="1" max="100" required value="<%= values.passengers || '1' %>">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="tollCosts">Toll Costs (KZT)</label>
+      <input type="number" id="tollCosts" name="tollCosts" step="any" min="0" max="1000000" value="<%= values.tollCosts || '0' %>">
+    </div>
+
+    <button type="submit" class="btn btn-primary">Calculate</button>
+  </form>
+
+  <% if (result) { %>
+    <div class="result-box">
+      <h2>Calculation Result</h2>
+      <ul class="details-list">
+        <li><strong>Fuel needed:</strong> <%= result.fuelNeeded %> L</li>
+        <li><strong>Fuel cost:</strong> <%= result.fuelCost %> KZT</li>
+        <li><strong>Total cost (one way):</strong> <%= result.totalCost %> KZT</li>
+        <li><strong>Cost per passenger:</strong> <%= result.costPerPassenger %> KZT</li>
+        <li><strong>Round-trip cost:</strong> <%= result.roundTripCost %> KZT</li>
+        <li><strong>Category:</strong> <%= result.category %></li>
+      </ul>
+    </div>
+  <% } %>
+</section>
+
+<%- include('partials/footer') %>
