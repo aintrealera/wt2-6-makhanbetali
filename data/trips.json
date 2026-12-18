@@ -1,0 +1,98 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111101",
+    "title": "Almaty Mountain Escape",
+    "destination": "Almaty, Kazakhstan",
+    "startDate": "2026-06-10",
+    "endDate": "2026-06-15",
+    "budget": 180000,
+    "status": "planned",
+    "notes": "Booked by Erassyl Makhanbetali (ID: 253008). Visit Big Almaty Lake and Shymbulak.",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111102",
+    "title": "Burabay Weekend",
+    "destination": "Burabay, Kazakhstan",
+    "startDate": "2026-07-03",
+    "endDate": "2026-07-05",
+    "budget": 75000,
+    "status": "planned",
+    "notes": "Road trip from Astana by car.",
+    "createdAt": "2026-05-02T11:30:00.000Z",
+    "updatedAt": "2026-05-02T11:30:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111103",
+    "title": "Turkistan Heritage Tour",
+    "destination": "Turkistan, Kazakhstan",
+    "startDate": "2026-04-12",
+    "endDate": "2026-04-16",
+    "budget": 140000,
+    "status": "completed",
+    "notes": "Visited the Mausoleum of Khoja Ahmed Yasawi.",
+    "createdAt": "2026-03-10T09:15:00.000Z",
+    "updatedAt": "2026-04-17T08:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111104",
+    "title": "Istanbul Autumn Break",
+    "destination": "Istanbul, Turkey",
+    "startDate": "2026-10-01",
+    "endDate": "2026-10-07",
+    "budget": 450000,
+    "status": "planned",
+    "notes": "Bosphorus cruise and historic peninsula.",
+    "createdAt": "2026-05-05T14:20:00.000Z",
+    "updatedAt": "2026-05-05T14:20:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111105",
+    "title": "Aktau Caspian Coast",
+    "destination": "Aktau, Kazakhstan",
+    "startDate": "2026-08-14",
+    "endDate": "2026-08-20",
+    "budget": 260000,
+    "status": "planned",
+    "notes": "Bozjyra canyon and Caspian Sea beaches.",
+    "createdAt": "2026-05-06T16:45:00.000Z",
+    "updatedAt": "2026-05-06T16:45:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111106",
+    "title": "Tashkent Food Trip",
+    "destination": "Tashkent, Uzbekistan",
+    "startDate": "2026-03-20",
+    "endDate": "2026-03-24",
+    "budget": 195000,
+    "status": "completed",
+    "notes": "Central Asian Plov Center and Chorsu Bazaar.",
+    "createdAt": "2026-02-18T12:00:00.000Z",
+    "updatedAt": "2026-03-25T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111107",
+    "title": "Kolsai & Kaindy Lakes",
+    "destination": "Saty, Kazakhstan",
+    "startDate": "2026-09-05",
+    "endDate": "2026-09-08",
+    "budget": 110000,
+    "status": "cancelled",
+    "notes": "Rescheduled due to weather conditions.",
+    "createdAt": "2026-05-07T09:00:00.000Z",
+    "updatedAt": "2026-05-08T18:30:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111108",
+    "title": "Baku Weekend Getaway",
+    "destination": "Baku, Azerbaijan",
+    "startDate": "2026-11-12",
+    "endDate": "2026-11-16",
+    "budget": 380000,
+    "status": "planned",
+    "notes": "Old City, Flame Towers and seaside boulevard.",
+    "createdAt": "2026-05-09T13:10:00.000Z",
+    "updatedAt": "2026-05-09T13:10:00.000Z"
+  }
+]
